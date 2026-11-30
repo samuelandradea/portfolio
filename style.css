@@ -166,7 +166,8 @@ ul { list-style: none; }
   font-size: clamp(1rem, 2.5vw, 1.35rem);
   color: var(--text-light-secondary);
   line-height: 1.55;
-  margin-bottom: 40px;
+  max-width: 480px;
+  margin: 0 auto 40px;
 }
 
 .block-light .hero-sub { color: var(--text-secondary); }
