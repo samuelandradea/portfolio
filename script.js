@@ -1,3 +1,5 @@
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+
 // Reveal on scroll
 const reveals = document.querySelectorAll('.reveal');
 const revealObserver = new IntersectionObserver(
